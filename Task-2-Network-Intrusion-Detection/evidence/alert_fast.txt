@@ -1,1 +1,15 @@
-
+12/29-05:25:30.653516 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:25:31.654756 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:25:32.657563 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:36:36.434150 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:36:37.436184 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:36:38.438590 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-06:02:06.421263 [**] [1:1000003:1] "NIDS-LAB UDP Packet Detected" [**] [Priority: 0] {UDP} 10.184.87.42:53 -> 10.0.2.15:40969
+12/29-06:21:33.966973 [**] [1:1000002:1] "NIDS-LAB TCP SYN Packet Detected" [**] [Priority: 0] {TCP} 10.0.2.15:48722 -> 10.0.2.2:80
+12/29-06:21:34.975773 [**] [1:1000002:1] "NIDS-LAB TCP SYN Packet Detected" [**] [Priority: 0] {TCP} 10.0.2.15:48722 -> 10.0.2.2:80
+12/29-06:46:52.013365 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-06:46:53.015734 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-06:46:54.048697 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-06:47:30.680414 [**] [1:1000002:1] "NIDS-LAB TCP SYN Packet Detected" [**] [Priority: 0] {TCP} 10.0.2.15:36384 -> 10.0.2.2:80
+12/29-06:47:31.711922 [**] [1:1000002:1] "NIDS-LAB TCP SYN Packet Detected" [**] [Priority: 0] {TCP} 10.0.2.15:36384 -> 10.0.2.2:80
+12/29-06:56:49.988095 [**] [1:1000003:1] "NIDS-LAB UDP Packet Detected" [**] [Priority: 0] {UDP} 10.0.2.15:48255 -> 10.0.2.2:9999

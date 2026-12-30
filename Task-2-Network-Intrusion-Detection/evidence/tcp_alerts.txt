@@ -1,0 +1,4 @@
+12/29-06:21:33.966973 [**] [1:1000002:1] "NIDS-LAB TCP SYN Packet Detected" [**] [Priority: 0] {TCP} 10.0.2.15:48722 -> 10.0.2.2:80
+12/29-06:21:34.975773 [**] [1:1000002:1] "NIDS-LAB TCP SYN Packet Detected" [**] [Priority: 0] {TCP} 10.0.2.15:48722 -> 10.0.2.2:80
+12/29-06:47:30.680414 [**] [1:1000002:1] "NIDS-LAB TCP SYN Packet Detected" [**] [Priority: 0] {TCP} 10.0.2.15:36384 -> 10.0.2.2:80
+12/29-06:47:31.711922 [**] [1:1000002:1] "NIDS-LAB TCP SYN Packet Detected" [**] [Priority: 0] {TCP} 10.0.2.15:36384 -> 10.0.2.2:80

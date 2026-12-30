@@ -1,0 +1,9 @@
+12/29-05:25:30.653516 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:25:31.654756 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:25:32.657563 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:36:36.434150 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:36:37.436184 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-05:36:38.438590 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-06:46:52.013365 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-06:46:53.015734 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
+12/29-06:46:54.048697 [**] [1:1000001:1] "NIDS-LAB ICMP Echo Request Detected" [**] [Priority: 0] {ICMP} 10.0.2.15 -> 10.0.2.2
